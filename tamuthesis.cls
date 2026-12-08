@@ -254,29 +254,29 @@
 % the commented out lines here make the ToC be formatted consistently with the chapter/section titles.
 % we were told that the ToC should always appear without italics, etc, so we commented it out (weird rule; if it ever changes, just put these lines back in)
 % TODO: would be nice to force TitleCase on the level 1+ subheadings but there's a bug methinks
-\@namedef{contentsline@text@0@format}{
+\@namedef{contentsline@text@0@format}{%
   \mdseries % <- it is BF by default; negates our toggle
   %\ifdefined\BoldHeadings\bfseries\fi\centering
   \MakeUppercase
 }
 
-\@namedef{contentsline@text@1@format}{
+\@namedef{contentsline@text@1@format}{%
   %\ifdefined\ItalicSections\itshape\fi
   %\ifdefined\BoldSections\bfseries\fi
 }
 
-\@namedef{contentsline@text@2@format}{
+\@namedef{contentsline@text@2@format}{%
   %\ifdefined\ItalicSubSections\itshape\fi
   %\ifdefined\BoldSubSections\bfseries\fi
 }
 
-\@namedef{contentsline@text@3@format}{
+\@namedef{contentsline@text@3@format}{%
   %\ifdefined\ItalicSubsubsections\itshape\fi
   %\ifdefined\BoldSubsubsections\bfseries\fi
 }
 
 % make page # font consistent with chapter title
-\AddToHook{contentsline/page/before}{
+\AddToHook{contentsline/page/before}{%
   \mdseries % <- it is bf by default
   %\ifdefined\BoldHeadings\bfseries\fi\centering%
 }
@@ -445,11 +445,11 @@
 
 % (the [titletoc] option of the appendix package no longer does this with latex-lab headings)
 \NewCommandCopy{\tamuthesis@addcontentsline}{\addcontentsline}
-\renewcommand{\addcontentsline}[3]{
+\renewcommand{\addcontentsline}[3]{%
   \if@inappendixhead
-  \tamuthesis@addcontentsline{#1}{#2}{\appendixname\space #3}
+  \tamuthesis@addcontentsline{#1}{#2}{\appendixname\space #3}%
   \else
-  \tamuthesis@addcontentsline{#1}{#2}{#3}
+  \tamuthesis@addcontentsline{#1}{#2}{#3}%
   \fi
 }
 
