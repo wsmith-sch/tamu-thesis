@@ -424,7 +424,7 @@
 }
 
 % FORMATTING THE APPENDIX
-% we want it to say "APPENDIX" before the Chapter heading, in the ToC, and in \ref's (but not before sections etc)
+% we want it to say "APPENDIX" before the Chapter heading and in the ToC (but not before sections etc)
 \newif\if@inappendixhead
 \@inappendixheadfalse
 
@@ -438,7 +438,6 @@
   \else
     \EditInstance{heading}{chapter}{prefix = \tamuthesis@appendixprefix}
   \fi
-  \renewcommand{\p@chapter}{\tamuthesis@appendixprefix~}
   \AddToHook{cmd/chapter/before}{\@inappendixheadtrue}
   \AddToHook{cmd/chapter/after}{\@inappendixheadfalse}
 }
