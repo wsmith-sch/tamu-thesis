@@ -360,7 +360,7 @@
 
       Major Subject: \department \par
       \vspace{3em}
-      Copyright \gradyear \hspace{.5em}\fullname
+      Copyright \gradyear\space\fullname
       \par
     \end{center}
   \end{titlepage}
