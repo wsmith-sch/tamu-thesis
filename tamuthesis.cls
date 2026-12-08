@@ -293,7 +293,7 @@
     pdftitle={\manuscripttitle},
     pdfauthor={\fullname},
     pdfsubject={\department},
-    pdfcopyright={ Copyright (C) \gradyear, \fullname},
+    pdfcopyright={Copyright \gradyear\space\fullname}, % as on the title page
     %pdflicenseurl={https://creativecommons.org/licenses/by-sa/4.0/},
     pdfpubtype={\papertype},
     pdflang={en},
@@ -360,7 +360,7 @@
 
       Major Subject: \department \par
       \vspace{3em}
-      Copyright \gradyear \hspace{.5em}\fullname
+      Copyright \gradyear\space\fullname
       \par
     \end{center}
   \end{titlepage}
