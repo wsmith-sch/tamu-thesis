@@ -293,7 +293,7 @@
     pdftitle={\manuscripttitle},
     pdfauthor={\fullname},
     pdfsubject={\department},
-    pdfcopyright={ Copyright (C) \gradyear, \fullname},
+    pdfcopyright={Copyright \gradyear\space\fullname},
     %pdflicenseurl={https://creativecommons.org/licenses/by-sa/4.0/},
     pdfpubtype={\papertype},
     pdflang={en},
