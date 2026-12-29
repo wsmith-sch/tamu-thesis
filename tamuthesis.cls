@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}[2026-06-01]
-\ProvidesClass{tamuthesis}[2026/11/24 TAMU thesis v1.3.2]
+\ProvidesClass{tamuthesis}[2026/12/29 TAMU thesis v1.3.3]
 
 \LoadClass[12pt]{report}
 
