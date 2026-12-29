@@ -41,6 +41,7 @@
 \usepackage{tikz}
 \usepackage{booktabs}
 \usepackage{algorithm}
+\providecommand{\algorithmautorefname}{Algorithm}
 \usepackage{algpseudocode}
 % The algorithm environment needs LaTeX 2026-11 or newer to work with tagging.
 % On older LaTeX (e.g. Overleaf's static TeX Live 2026 image), it fails to compile,
@@ -61,7 +62,7 @@
   \addvspace{\intextsep}
 }
 \IfFileExists{latex-lab-firstaid-float.ltx}{}
-{\RenewEnvironmentCopy{algorithm}{plainalgorithm}}
+{\DeclareEnvironmentCopy{algorithm}{plainalgorithm}}
 
 % This is for formatting the bibliography; see Ch. 5
 % Customize the style as is appropriate for your discipline.
